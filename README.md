@@ -254,7 +254,6 @@ Developed as a group project by B.Tech students at **Bennett University**.
 | Manan Rana |
 | Shivendra Singh |
 | Sushant Singh |
-| Daksh Sharma |
 
 **Course:** Computational Thinking and Programming (2026CSAE100)
 
