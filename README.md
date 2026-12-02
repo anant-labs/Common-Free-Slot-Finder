@@ -244,7 +244,7 @@ The current version works through a local command-line interface and uses a week
 - Calendar import and export to reduce manual data entry.
 - Custom scoring preferences for meeting times.
 
-## Team
+## Project Contributors
 
 Developed as a group project by B.Tech students at **Bennett University**.
 
