@@ -1,0 +1,61 @@
+name,day,start,end,activity
+Anant,Monday,09:00,10:00,Lecture
+Anant,Monday,11:00,12:00,Lab
+Anant,Monday,14:00,15:00,Tutorial
+Anant,Tuesday,09:00,11:00,Lab
+Anant,Tuesday,14:00,16:00,Lab
+Anant,Wednesday,09:00,10:30,Lecture
+Anant,Wednesday,11:00,12:30,Lab
+Anant,Wednesday,14:00,15:30,Tutorial
+Anant,Thursday,09:00,10:00,Lecture
+Anant,Thursday,15:00,17:00,Club work
+Anant,Friday,09:00,10:00,Lecture
+Anant,Friday,14:00,15:00,Club work
+Manan,Monday,09:30,10:30,Lecture
+Manan,Monday,12:00,13:00,Lab
+Manan,Monday,15:30,16:30,Tutorial
+Manan,Tuesday,09:00,10:30,Lecture
+Manan,Tuesday,13:00,14:30,Lab
+Manan,Wednesday,10:00,11:00,Lecture
+Manan,Wednesday,12:00,13:30,Lab
+Manan,Wednesday,15:00,16:30,Tutorial
+Manan,Thursday,10:00,11:30,Lecture
+Manan,Thursday,15:30,16:30,Tutorial
+Manan,Friday,09:30,11:00,Lecture
+Manan,Friday,15:00,16:15,Project work
+Shivendra,Monday,09:00,09:45,Lecture
+Shivendra,Monday,11:30,12:30,Lab
+Shivendra,Monday,14:30,15:30,Tutorial
+Shivendra,Tuesday,10:00,11:00,Lecture
+Shivendra,Tuesday,14:00,15:30,Lab
+Shivendra,Wednesday,09:00,10:00,Lecture
+Shivendra,Wednesday,11:30,13:00,Lab
+Shivendra,Wednesday,13:30,15:00,Tutorial
+Shivendra,Thursday,09:30,10:30,Lecture
+Shivendra,Thursday,14:00,15:30,Lab
+Shivendra,Friday,10:00,11:00,Lecture
+Sushant,Monday,10:00,10:30,Tutorial
+Sushant,Monday,12:00,12:30,Club work
+Sushant,Monday,16:00,17:00,Lab
+Sushant,Tuesday,09:30,11:00,Lecture
+Sushant,Tuesday,15:00,16:30,Lab
+Sushant,Wednesday,10:30,11:30,Lecture
+Sushant,Wednesday,12:30,14:00,Lab
+Sushant,Wednesday,15:30,17:00,Club work
+Sushant,Thursday,09:00,10:00,Lecture
+Sushant,Thursday,16:00,17:30,Lab
+Sushant,Friday,09:00,10:00,Lecture
+Sushant,Friday,14:30,15:30,Club work
+Daksh,Monday,09:00,10:00,Lecture
+Daksh,Monday,11:00,11:45,Tutorial
+Daksh,Monday,14:00,15:00,Lab
+Daksh,Tuesday,09:00,10:00,Lecture
+Daksh,Tuesday,10:30,11:00,Tutorial
+Daksh,Tuesday,14:30,16:00,Lab
+Daksh,Wednesday,09:30,10:45,Lecture
+Daksh,Wednesday,13:00,14:30,Lab
+Daksh,Wednesday,16:00,17:30,Club work
+Daksh,Thursday,10:30,12:00,Lecture
+Daksh,Thursday,14:30,16:00,Lab
+Daksh,Friday,11:00,12:00,Lecture
+Daksh,Friday,13:30,14:30,Lab
